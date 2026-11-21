@@ -1,0 +1,9 @@
+;Version, 1, 0
+;Qbar_read0_before_max (wax=1e-06|wpd=1e-06),;Qbar_read0_before_max (wax=1e-06|wpd=2e-06),;Qbar_read0_before_max (wax=1e-06|wpd=3e-06),;Qbar_read0_before_max (wax=2e-06|wpd=1e-06),;Qbar_read0_before_max (wax=2e-06|wpd=2e-06),;Qbar_read0_before_max (wax=2e-06|wpd=3e-06),;Qbar_read0_before_max (wax=3e-06|wpd=1e-06),;Qbar_read0_before_max (wax=3e-06|wpd=2e-06),;Qbar_read0_before_max (wax=3e-06|wpd=3e-06)
+;X, Y,;X, Y,;X, Y,;X, Y,;X, Y,;X, Y,;X, Y,;X, Y,;X, Y
+;Re, Re,;Re, Re,;Re, Re,;Re, Re,;Re, Re,;Re, Re,;Re, Re,;Re, Re,;Re, Re
+;wpu, Y,;wpu, Y,;wpu, Y,;wpu, Y,;wpu, Y,;wpu, Y,;wpu, Y,;wpu, Y,;wpu, Y
+;xunit, yunit,;xunit, yunit,;xunit, yunit,;xunit, yunit,;xunit, yunit,;xunit, yunit,;xunit, yunit,;xunit, yunit,;xunit, yunit
+1e-06,1.110513161336422e-08,1e-06,5.811234433676751e-09,1e-06,3.934865324930489e-09,1e-06,1.125963617158545e-08,1e-06,5.892085513540853e-09,1e-06,3.989610687115644e-09,1e-06,1.285753459919468e-08,1e-06,6.728254291010366e-09,1e-06,4.555791886355733e-09
+2e-06,1.095336965228906e-08,2e-06,5.731818460995965e-09,2e-06,3.881091652918916e-09,2e-06,1.110787415663883e-08,2e-06,5.812669538464216e-09,2e-06,3.935836952652959e-09,2e-06,1.270577265234256e-08,2e-06,6.64883837080428e-09,2e-06,4.502018268010833e-09
+3e-06,1.115575778961967e-08,3e-06,5.837726682555434e-09,3e-06,3.952803528332653e-09,3e-06,1.131026235597849e-08,3e-06,5.918577752614428e-09,3e-06,4.007548893448547e-09,3e-06,1.290816082282465e-08,3e-06,6.754746637781905e-09,3e-06,4.573730084524324e-09

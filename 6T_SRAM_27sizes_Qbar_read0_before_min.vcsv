@@ -1,0 +1,9 @@
+;Version, 1, 0
+;Qbar_read0_before_min (wax=1e-06|wpd=1e-06),;Qbar_read0_before_min (wax=1e-06|wpd=2e-06),;Qbar_read0_before_min (wax=1e-06|wpd=3e-06),;Qbar_read0_before_min (wax=2e-06|wpd=1e-06),;Qbar_read0_before_min (wax=2e-06|wpd=2e-06),;Qbar_read0_before_min (wax=2e-06|wpd=3e-06),;Qbar_read0_before_min (wax=3e-06|wpd=1e-06),;Qbar_read0_before_min (wax=3e-06|wpd=2e-06),;Qbar_read0_before_min (wax=3e-06|wpd=3e-06)
+;X, Y,;X, Y,;X, Y,;X, Y,;X, Y,;X, Y,;X, Y,;X, Y,;X, Y
+;Re, Re,;Re, Re,;Re, Re,;Re, Re,;Re, Re,;Re, Re,;Re, Re,;Re, Re,;Re, Re
+;wpu, Y,;wpu, Y,;wpu, Y,;wpu, Y,;wpu, Y,;wpu, Y,;wpu, Y,;wpu, Y,;wpu, Y
+;xunit, yunit,;xunit, yunit,;xunit, yunit,;xunit, yunit,;xunit, yunit,;xunit, yunit,;xunit, yunit,;xunit, yunit,;xunit, yunit
+1e-06,1.799999957932215,1e-06,1.799999957176605,1e-06,1.799999949427297,1e-06,1.799999957931303,1e-06,1.799999957175694,1e-06,1.799999949426386,1e-06,1.799999957930526,1e-06,1.799999957174918,1e-06,1.79999994942561
+2e-06,1.799999978737216,2e-06,1.7999999783553,2e-06,1.799999974438482,2e-06,1.799999978736756,2e-06,1.79999997835484,2e-06,1.799999974438022,2e-06,1.799999978736363,2e-06,1.799999978354448,2e-06,1.799999974437629
+3e-06,1.799999985774756,3e-06,1.799999985519246,3e-06,1.799999982898814,3e-06,1.799999985774448,3e-06,1.799999985518938,3e-06,1.799999982898505,3e-06,1.799999985774185,3e-06,1.799999985518676,3e-06,1.799999982898243
